@@ -1,0 +1,46 @@
+[
+  {
+    "id": "membro-1",
+    "initials": "MD",
+    "name": "Margherita Disabato",
+    "role": "Frontend, UI/UX Designer",
+    "shortBio": "Layout grafico e responsive, creazione sezione Servizi e gestione dell'identità visiva e adattamento dispositivi.",
+    "bio": "Responsabile dell'esperienza utente e dell'interfaccia di TechNova. Cura la progettazione del layout grafico, lo sviluppo responsivo, la creazione della sezione Servizi e l'adattamento visivo per ogni dispositivo.",
+    "email": "m.disabato@technova.it",
+    "location": "Remoto / Italia",
+    "badges": ["Frontend", "UI/UX Designer", "Responsive", "Servizi"]
+  },
+  {
+    "id": "membro-2",
+    "initials": "ML",
+    "name": "Michele Di Leo",
+    "role": "Frontend, Project Manager",
+    "shortBio": "Coordinatore dei ruoli, sviluppo della Pagina Iniziale e Portfolio, e gestione della versione in React.",
+    "bio": "Project Manager e sviluppatore frontend per TechNova. Coordina le attività e i ruoli del team, cura lo sviluppo della Home e del Portfolio, e gestisce la versione dell'applicazione in React.",
+    "email": "m.dileo@technova.it",
+    "location": "Remoto / Italia",
+    "badges": ["Project Manager", "Frontend", "React", "Portfolio"]
+  },
+  {
+    "id": "membro-3",
+    "initials": "AS",
+    "name": "Alessandro Scianna",
+    "role": "Frontend Developer",
+    "shortBio": "Creazione della sezione Team, test del sito e del layout, e redazione del README del repository.",
+    "bio": "Sviluppatore frontend responsabile della creazione della sezione Team. Conduce test su layout e funzionalità del sito e si occupa della documentazione tecnica e della redazione del file README del repository.",
+    "email": "a.scianna@technova.it",
+    "location": "Remoto / Italia",
+    "badges": ["Frontend", "Team Section", "Testing", "README"]
+  },
+  {
+    "id": "membro-4",
+    "initials": "MB",
+    "name": "Mariadomenica Bruno",
+    "role": "Frontend, UI/UX Designer",
+    "shortBio": "Creazione della sezione Contatti e form UI, esperienza utente del modulo e documentazione tecnica del sito.",
+    "bio": "Frontend e UI/UX Designer incaricata della progettazione e sviluppo della sezione Contatti e dei moduli UI, con particolare attenzione all'esperienza utente e alla redazione della documentazione tecnica del sito.",
+    "email": "m.bruno@technova.it",
+    "location": "Remoto / Italia",
+    "badges": ["Frontend", "UI/UX Designer", "Contatti", "Docs"]
+  }
+]

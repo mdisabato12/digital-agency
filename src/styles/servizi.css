@@ -1,0 +1,162 @@
+/* HERO: la base è .sezione-hero (style.css), qui solo le differenze di servizi */
+.sezione-hero-box {
+  max-width: 54em;
+}
+
+.sezione-hero-titolo {
+  margin: 0 auto 0.6em;
+  max-width: 24em;
+  font-size: clamp(1.75rem, 3.4vw, 2.5rem);
+  line-height: 1.2;
+}
+
+.sezione-hero-testo {
+  margin-bottom: 1.6em;
+  color: var(--colore-con);
+}
+
+.servizi-intro-bottoni {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85em;
+  max-width: 38em;
+  margin: 0 auto;
+}
+
+/* BOTTONI CONDIVISI (introduzione + azioni nei blocchi) */
+.servizi-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0.8em 1.4em;
+  background-color: var(--colore-cta);
+  color: var(--colore-base);
+  border: 1px solid var(--colore-cta);
+  border-radius: var(--raggio-pillola);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.9em;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.15s ease;
+}
+
+.servizi-btn:hover,
+.servizi-btn:focus-visible {
+  background-color: var(--colore-cta-hover);
+  border-color: var(--colore-cta-hover);
+  color: var(--colore-base);
+  transform: translateY(-1px);
+  outline: none;
+}
+
+/* BLOCCHI DI SERVIZIO */
+
+.sottosezione .sottosezione-media {
+  flex: 1 1 0;
+  padding: 1.5em 2vw;
+}
+
+.sottosezione .sottosezione-foto {
+  height: auto;
+  min-height: calc(var(--altezza-sottosezione) * 0.62);
+  max-height: 20em;
+  width: 100%;
+  object-fit: cover;
+  border: var(--bordo-linea);
+  border-radius: var(--raggio-campo);
+  box-shadow: var(--ombra);
+}
+
+.sottosezione .sottosezione-titolo {
+  color: var(--colore-testo);
+}
+
+.sottosezione .sottosezione-tagline {
+  color: var(--colore-con);
+}
+
+.sottosezione .sottosezione-dettagli {
+  color: var(--colore-testo);
+}
+
+#servizi-outro {
+  background-color: color-mix(in srgb, var(--colore-base) 52%, transparent);
+}
+
+/* FEATURE — due voci affiancate in orizzontale */
+.servizi-blocco-feature {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25em;
+  max-width: 34em;
+  margin-top: 1em;
+}
+
+.servizi-blocco-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: left;
+  gap: 0.75em;
+  padding: 0.85em 1em;
+  border: var(--bordo-linea);
+  border-radius: var(--raggio-campo);
+  background-color: var(--colore-base);
+}
+
+.servizi-blocco-icona {
+  flex-shrink: 0;
+  font-size: 1.35em;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  color: var(--colore-cta);
+}
+
+.servizi-blocco-testo {
+  font-size: 0.8em;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.35;
+  color: var(--colore-testo);
+}
+
+.servizi-blocco-azioni {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85em;
+  margin-top: 1.5em;
+}
+
+@media (max-width: 48em) {
+  .servizi-intro-bottoni {
+    grid-template-columns: 1fr;
+  }
+
+  .sottosezione .sottosezione-media {
+    display: block;
+    width: 100%;
+    padding: 1.25em 1.25em 0.5em;
+  }
+
+  .sottosezione .sottosezione-foto {
+    min-height: 10em;
+    max-height: 13.5em;
+  }
+
+  .servizi-blocco-feature {
+    grid-template-columns: 1fr;
+    gap: 0.85em;
+    max-width: 100%;
+  }
+
+  .servizi-blocco-azioni {
+    justify-content: center;
+  }
+}

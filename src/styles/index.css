@@ -1,0 +1,193 @@
+/* =========================================
+   HOME — Hero
+   Le regole comuni (.sezione / .sottosezione* e
+   relative varianti) sono definite in style.css:
+   qui restano solo gli stili specifici dell'home.
+   ========================================= */
+
+/* Variante di .sezione per l'hero */
+.sezione-hero {
+  isolation: isolate;
+  position: relative;
+}
+
+/* =========================================
+   HERO HOME
+   ========================================= */
+.hero-img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: -1;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  filter: brightness(80%);
+}
+
+.hero-pill {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: stretch;
+  width: min(92%, 70em);
+  background: var(--colore-base);
+  border-radius: 0 var(--raggio-pannello) var(--raggio-pannello) 0;
+  box-shadow:
+    1em 1em #00000050,
+    2em 2em #00000030;
+  overflow: hidden;
+}
+
+.hero-logo {
+  mask-image: radial-gradient(closest-side, #000 75%, transparent);
+  width: 22em;
+  max-width: 35%;
+  object-fit: cover;
+}
+
+.hero-testo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2em 4em 2em 2em;
+}
+
+.hero-testo > :is(h1, h3, p) {
+  color: var(--colore-testo);
+  text-shadow:
+    0.3em 0.3em #00000050,
+    0.5em 0.5em #00000030;
+}
+
+.hero-azioni {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1em;
+  margin-top: 1.5em;
+}
+
+/* Pulsanti hero */
+.hero-btn {
+  padding: 0.8em 1.5em;
+  border: 2px solid var(--colore-cta);
+  border-radius: var(--raggio-pillola);
+  background-color: var(--colore-cta);
+  color: var(--colore-base);
+  font-weight: bold;
+  cursor: pointer;
+  min-width: 10em;
+  width: 10em;
+}
+
+.hero-btn:hover {
+  background-color: var(--colore-cta-hover);
+  color: var(--colore-base);
+}
+
+#home-hero {
+  height: var(--altezza-sezione);
+}
+
+#home-hero-btn1,
+#home-hero-btn2 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1em;
+  line-height: 1;
+  text-decoration: none;
+  box-sizing: border-box;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.15s ease;
+}
+
+#home-hero-btn1:hover {
+  background-color: var(--colore-cta-hover);
+  border-color: var(--colore-cta-hover);
+  color: var(--colore-base);
+  transform: translateY(-1px);
+}
+
+#home-hero-btn2 {
+  background: transparent;
+  color: var(--colore-cta);
+}
+
+#home-hero-btn2:hover {
+  background: var(--colore-cta);
+  border-color: var(--colore-cta);
+  color: var(--colore-base);
+  transform: translateY(-1px);
+}
+
+
+@media screen and (max-width: 48em) {
+  #home-hero {
+    height: auto;
+    min-height: 0;
+  }
+
+  .hero-pill {
+    flex-direction: column;
+    align-items: center;
+    width: 92%;
+    max-width: 34em;
+    border-radius: 2em;
+    padding-bottom: 0.5em;
+  }
+
+  .hero-logo {
+    max-width: 45%;
+    width: 9.5em;
+    max-height: 7em;
+    object-fit: contain;
+  }
+
+  .hero-testo {
+    padding: 0.5em 1.25em 1em;
+  }
+
+  .hero-testo > h1 {
+    font-size: clamp(1.5rem, 6vw, 2rem);
+    margin: 0.2em 0;
+  }
+
+  .hero-azioni {
+    margin-top: 0.9em;
+    gap: 0.65em;
+  }
+
+  .sezione-hero {
+    padding: 1.5em 0;
+  }
+}
+
+
+@media screen and (max-width: 48em) {
+  .hero-pill {
+    flex-direction: column;
+    align-items: center;
+    border-radius: 2em;
+  }
+
+  .hero-logo {
+    max-width: 60%;
+    width: 14em;
+  }
+
+  .hero-testo {
+    padding: 1em;
+  }
+
+  .sezione-hero {
+    padding: 2em 0;
+  }
+}

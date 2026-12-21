@@ -1,0 +1,231 @@
+/* =========================================
+   ASSISTENTE AI FLOATING
+   ========================================= */
+.ai-assistant {
+  position: fixed;
+  right: 2.5vw;
+  bottom: 2em;
+  z-index: 950;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.75em;
+  scrollbar-color: var(--colore-con) var(--colore-base);
+  scrollbar-width: thin;
+}
+
+.ai-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.2em;
+  height: 3.2em;
+  border: 2px solid var(--colore-con);
+  border-radius: 50%;
+  background-color: var(--colore-base);
+  color: var(--colore-con);
+  box-shadow: var(--ombra);
+  box-sizing: border-box;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.ai-toggle:hover,
+.ai-toggle:focus-visible {
+  background-color: var(--colore-con);
+  color: var(--colore-base);
+  transform: translateY(-2px);
+  outline: none;
+}
+
+.ai-panel {
+  width: min(20em, 88vw);
+  background-color: var(--colore-base);
+  color: var(--colore-testo);
+  border: var(--bordo-linea);
+  border-radius: 12px;
+  box-shadow: var(--ombra);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.ai-panel[hidden] {
+  display: none;
+}
+
+.ai-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75em 1em;
+  background-color: var(--colore-aff);
+  border-bottom: var(--bordo-linea);
+}
+
+.ai-titolo {
+  font-size: 0.9em;
+  font-weight: 800;
+  color: var(--colore-cta);
+  letter-spacing: 0.04em;
+}
+
+.ai-close {
+  background: transparent;
+  border: none;
+  color: var(--colore-testo);
+  font-size: 1.4em;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 0.2em;
+}
+
+.ai-messages {
+  padding: 0.9em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6em;
+  max-height: 14em;
+  overflow-y: auto;
+}
+
+.ai-msg {
+  margin: 0;
+  padding: 0.55em 0.8em;
+  border-radius: 8px;
+  font-size: 0.88em;
+  line-height: 1.45;
+}
+
+.ai-msg-bot {
+  align-self: flex-start;
+  background-color: color-mix(
+    in srgb,
+    var(--colore-aff) 40%,
+    var(--colore-base)
+  );
+  border: var(--bordo-linea);
+}
+
+.ai-msg-user {
+  align-self: flex-end;
+  background-color: var(--colore-cta);
+  color: var(--colore-base);
+  font-weight: 600;
+}
+
+.ai-msg a {
+  color: var(--colore-con);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.ai-form {
+  display: flex;
+  gap: 0.4em;
+  padding: 0.65em;
+  border-top: var(--bordo-linea);
+  background-color: color-mix(
+    in srgb,
+    var(--colore-base) 92%,
+    var(--colore-aff)
+  );
+}
+
+.ai-input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.55em 0.7em;
+  border: var(--bordo-linea);
+  border-radius: var(--raggio-campo);
+  background-color: var(--colore-base);
+  color: var(--colore-testo);
+  font-size: 0.88em;
+}
+
+.ai-input:focus {
+  outline: none;
+  border-color: var(--colore-con);
+}
+
+.ai-send {
+  padding: 0 0.85em;
+  border: none;
+  border-radius: var(--raggio-campo);
+  background-color: var(--colore-cta);
+  color: var(--colore-base);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+/* GESTIONE DOPPIO FLOAT SU MOBILE */
+@media (max-width: 48em) {
+  .ritorno-bottone {
+    right: 4vw;
+    bottom: 1.5em;
+    width: 2.9em;
+    height: 2.9em;
+  }
+
+  .ai-assistant {
+    right: 4vw;
+    bottom: 5.1em;
+    /* 1.5em + 2.9em + 0.7em di margine */
+  }
+
+  .ai-toggle {
+    width: 2.9em;
+    height: 2.9em;
+  }
+}
+
+/* MEDIA */
+@media screen and (width <=900px) {
+  .header-burger {
+    display: flex;
+  }
+
+  .header-header-navigazione {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0.75em 1em 1.25em;
+    gap: 0.75em;
+    background: var(--colore-base);
+    border-bottom: 1px solid var(--colore-linea);
+    box-shadow: var(--ombra);
+    z-index: 998;
+  }
+
+  .header-header-navigazione.is-open {
+    display: flex;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25em;
+  }
+
+  .header-header-link {
+    height: auto;
+    padding: 0.75em 1em;
+    justify-content: center;
+    border-bottom: none;
+    border-radius: var(--raggio-campo);
+  }
+
+  .header-header-cta,
+  #header-header-cta {
+    width: 100%;
+    text-align: center;
+    padding: 0.7em 1.2em;
+  }
+}

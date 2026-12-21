@@ -1,0 +1,261 @@
+/* =========================================
+   LIGHT MODE — toni chiari e logo leggibile
+   ========================================= */
+body.light-mode {
+  --colore-base: #f8fafc;
+  --colore-aff: #eef2f6;
+  --colore-con: #1d4ed8;
+  --colore-cta: #1d4ed8;
+  --colore-cta-hover: #1e40af;
+  --colore-testo: #0c142a;
+  --colore-linea: #0c142a22;
+  /* ridichiarato: deve usare il --colore-linea chiaro */
+  --bordo-linea: 1px solid var(--colore-linea);
+  --colore-footer: #e2e8f0;
+  --ombra: 0 0.4em 1.4em #0c142a14;
+}
+
+body.light-mode,
+body.light-mode main {
+  background-color: var(--colore-base);
+  color: var(--colore-testo);
+}
+
+body.light-mode header,
+body.light-mode .site-header {
+  background: var(--colore-base);
+  color: var(--colore-testo);
+  border-bottom-color: var(--colore-linea);
+}
+
+body.light-mode #header-header-navigazione,
+body.light-mode .header-header-navigazione,
+body.light-mode #header-header-nav,
+body.light-mode .header-header-menu {
+  background: var(--colore-base);
+  color: var(--colore-testo);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+body.light-mode .header-logo-link,
+body.light-mode .footer-logo-link {
+  padding: 0.2em 0.45em;
+  border-radius: var(--raggio-campo);
+  background-color: #cbd5e1;
+}
+
+body.light-mode .header-header-logo,
+body.light-mode .footer-logo {
+  filter: drop-shadow(0 0 1px #0c142a80);
+}
+
+body.light-mode .header-header-link,
+body.light-mode .header-header-menu a {
+  color: var(--colore-testo);
+}
+
+body.light-mode .header-header-link:hover,
+body.light-mode .header-header-link:focus-visible,
+body.light-mode .header-header-menu a:hover,
+body.light-mode .header-header-menu a:focus-visible {
+  background-color: var(--colore-aff);
+  color: var(--colore-con);
+  border-bottom-color: var(--colore-con);
+}
+
+body.light-mode .header-burger span {
+  background-color: var(--colore-testo);
+}
+
+body.light-mode .header-header-cta,
+body.light-mode #header-header-cta,
+body.light-mode .sottosezione-bottone {
+  background-color: var(--colore-cta);
+  border-color: var(--colore-cta);
+  color: var(--colore-base);
+}
+
+body.light-mode .header-header-cta:hover,
+body.light-mode .header-header-cta:focus-visible,
+body.light-mode #header-header-cta:hover,
+body.light-mode #header-header-cta:focus-visible,
+body.light-mode .sottosezione-bottone:hover,
+body.light-mode .sottosezione-bottone:focus-visible {
+  background-color: var(--colore-cta-hover);
+  border-color: var(--colore-cta-hover);
+  color: var(--colore-base);
+}
+
+body.light-mode .servizi-btn {
+  background-color: transparent;
+  border-color: var(--colore-cta);
+  color: var(--colore-cta);
+}
+
+body.light-mode .servizi-btn:hover,
+body.light-mode .servizi-btn:focus-visible {
+  background-color: var(--colore-cta);
+  border-color: var(--colore-cta);
+  color: var(--colore-base);
+}
+
+body.light-mode .sottosezione-bottone1 {
+  background-color: var(--colore-base);
+  border-color: var(--colore-cta);
+  color: var(--colore-cta);
+}
+
+body.light-mode .sottosezione-bottone1:hover,
+body.light-mode .sottosezione-bottone1:focus-visible {
+  background-color: var(--colore-cta);
+  border-color: var(--colore-cta);
+  color: var(--colore-base);
+}
+
+body.light-mode .header-header-theme-btn,
+body.light-mode #header-header-darkbutton {
+  background-color: var(--colore-aff);
+  border-color: var(--colore-linea);
+  color: var(--colore-testo);
+}
+
+body.light-mode .header-header-theme-btn:hover,
+body.light-mode #header-header-darkbutton:hover,
+body.light-mode .header-header-theme-btn:focus-visible,
+body.light-mode #header-header-darkbutton:focus-visible {
+  background-color: var(--colore-base);
+  border-color: var(--colore-con);
+  color: var(--colore-con);
+}
+
+body.light-mode .sezione,
+body.light-mode .sottosezione {
+  background-color: var(--colore-base);
+  color: var(--colore-testo);
+}
+
+body.light-mode .sezione-riquadro,
+body.light-mode .sottosezione-contatti,
+body.light-mode .sezione-hero-box,
+body.light-mode .servizi-blocco-item,
+body.light-mode .team-body-card,
+body.light-mode .team-body-detail,
+body.light-mode .team-body-detail-meta {
+  background-color: var(--colore-aff);
+  color: var(--colore-testo);
+  border-color: var(--colore-linea);
+}
+
+body.light-mode .team-body-badge,
+body.light-mode .sezione-hero-etichetta,
+body.light-mode .sottosezione-etichetta {
+  background-color: var(--colore-base);
+  color: var(--colore-con);
+  border-color: var(--colore-linea);
+}
+
+body.light-mode .servizi-blocco-icona,
+body.light-mode .team-body-role,
+body.light-mode .sottosezione-tagline {
+  color: var(--colore-con);
+}
+
+body.light-mode .team-body-avatar,
+body.light-mode .team-body-detail-avatar {
+  color: var(--colore-base);
+}
+
+body.light-mode .footer-titolo {
+  color: var(--colore-con);
+}
+
+body.light-mode #footer-footer,
+body.light-mode #footer-footer.site-footer {
+  background-color: var(--colore-footer);
+  color: var(--colore-testo);
+  border-top-color: var(--colore-linea);
+}
+
+body.light-mode .footer-link,
+body.light-mode .footer-descrizione,
+body.light-mode #footer-footer-copyright {
+  color: var(--colore-testo);
+}
+
+body.light-mode .footer-link:hover,
+body.light-mode .footer-link:focus-visible {
+  color: var(--colore-cta-hover);
+}
+
+body.light-mode .footer-social-link,
+body.light-mode #footer-footer-social .footer-social-link {
+  background-color: var(--colore-base);
+  border-color: var(--colore-linea);
+  color: var(--colore-testo);
+}
+
+body.light-mode .footer-social-link:hover,
+body.light-mode .footer-social-link:focus-visible,
+body.light-mode #footer-footer-social .footer-social-link:hover,
+body.light-mode #footer-footer-social .footer-social-link:focus-visible {
+  background-color: var(--colore-cta);
+  border-color: var(--colore-cta);
+  color: var(--colore-base);
+}
+
+body.light-mode .footer-social-link:hover svg,
+body.light-mode .footer-social-link:focus-visible svg,
+body.light-mode #footer-footer-social .footer-social-link:hover svg,
+body.light-mode #footer-footer-social .footer-social-link:focus-visible svg {
+  stroke: var(--colore-base);
+  color: var(--colore-base);
+}
+
+body.light-mode .footer-social-link:hover svg [fill]:not([fill="none"]),
+body.light-mode
+  .footer-social-link:focus-visible
+  svg
+  [fill]:not([fill="none"]) {
+  fill: var(--colore-base);
+}
+
+/* TRASPARENZE — stesse aree del tema scuro, dove si vede lo sfondo.
+   !important serve perché script.js, in light mode, colora le sezioni con
+   uno stile inline che altrimenti vincerebbe sul CSS. */
+body.light-mode .sezione-hero,
+body.light-mode .sottosezione-contatti {
+  background-color: color-mix(
+    in srgb,
+    var(--colore-aff) 52%,
+    transparent
+  ) !important;
+}
+
+body.light-mode #servizi-outro {
+  background-color: color-mix(
+    in srgb,
+    var(--colore-base) 52%,
+    transparent
+  ) !important;
+}
+
+/* Light mode */
+body.light-mode .ai-panel {
+  background-color: var(--colore-base);
+  color: var(--colore-testo);
+  border-color: var(--colore-linea);
+}
+
+body.light-mode .ai-header {
+  background-color: var(--colore-aff);
+  border-bottom-color: var(--colore-linea);
+}
+
+body.light-mode .ai-titolo {
+  color: var(--colore-con);
+}
+
+body.light-mode .ai-msg-bot {
+  background-color: var(--colore-aff);
+}
