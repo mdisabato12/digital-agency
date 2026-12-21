@@ -1,5 +1,7 @@
 # TechNova Digital Agency — versione React
 
+Realizzazione di un sito web React relativo ad una agenzia digitale.
+
 Conversione del sito vanilla JS (`LAST_LAST_REFACTORING`) in un progetto
 **Vite + React 19 (JavaScript)** con `react-router-dom`. Classi, CSS e
 struttura del DOM restano quelli originali: solo la logica è stata
